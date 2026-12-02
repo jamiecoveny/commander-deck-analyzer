@@ -26,7 +26,7 @@
     "react": "^18",
     "react-dom": "^18",
     "stream-chain": "^3.6.1",
-    "stream-json": "^2.1.0",
+    "stream-json": "^3.7.0",
     "zod": "^4.4.1"
   },
   "devDependencies": {
